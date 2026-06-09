@@ -1,0 +1,39 @@
+<div class="container text-center">
+  <div class="row">
+    <div class="col">
+      <img src="https://m.media-amazon.com/images/I/61EbRN6G3-L._AC_UF1000,1000_QL80_.jpg" height="800px">
+    </div>
+    <div class="col">
+      <p>Hybrid tea roses represent the quintessential image of the flower, renowned for their long, sturdy stems and perfectly sculpted, high-centered buds. They are the premier choice for cut-flower arrangements and formal gardens because each upright stem typically bears just one large, symmetrical bloom. These roses flower continuously throughout the growing season, filling the air with a strong, traditional fragrance. However, their tall, sparse growth habit means they often look best when planted in dedicated beds or paired with lower-growing perennials that hide their bare lower branches.</p>
+       <p>Climbing roses bring height and dramatic structure to landscapes by producing long, vigorous canes that can be trained along supports. While they lack the natural tendrils of vines to grip surfaces on their own, their stiff, flexible stems easily weave through trellises, arbors, fences, and walls when manually secured. These plants are prized for their heavy bursts of flowers, with many modern varieties repeating their blooms from spring until autumn. Utilizing climbing roses is an excellent strategy for small gardens, as they maximize vertical space and cover plain hardscapes with cascading sheets of colorful blooms.</p>
+
+<p>Shrub roses are celebrated for their exceptionally hardy nature, dense foliage, and wide, bushy growth habits. Unlike delicate heirloom varieties, modern shrub roses require minimal maintenance, show strong resistance to common pests and diseases, and survive harsh winters with ease. They bloom profusely in large clusters, covering the entire plant in color rather than focusing on single, long-stemmed flowers. Because of their sprawling and reliable structure, gardeners frequently use them as informal hedges, structural border plants, or mass ground covers to fill large open spaces efficiently.</p>
+<p>When viewing these three rose types side by side, their distinct growth habits and architectural functions become immediately apparent. The hybrid tea rose stands rigid and upright, focusing its energy into a few pristine, individual blossoms perched high above the foliage. In contrast, the climbing rose extends outward and upward with elongated canes designed to scale tall structures, creating an expansive curtain of flowers. Meanwhile, the shrub rose forms a low, compact, mound-like shape that prioritizes overall fullness and thick clusters of petals over vertical height or individual stem length.</p>   
+</div>
+    
+  </div>
+</div>
+
+
+<div class="container text-center">
+  <div class="row">
+    @for (item of cardData; track item.id) {
+  <div class="col-md-4">
+     <div class="col-md-4"> <app-card [data]="item"></app-card></div>
+    </div>
+} @empty {
+  <li>There are no items.</li>
+}
+    
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
